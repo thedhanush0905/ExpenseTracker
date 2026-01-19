@@ -1,0 +1,13 @@
+target/
+.git/
+.gitignore
+.idea/
+.vscode/
+*.iml
+.env
+.env.local
+.DS_Store
+README.md
+HELP.md
+mvnw
+mvnw.cmd
