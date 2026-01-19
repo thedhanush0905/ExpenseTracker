@@ -1,0 +1,13 @@
+node_modules/
+dist/
+.git/
+.gitignore
+.env
+.env.local
+.DS_Store
+.vscode/
+*.md
+README.md
+GOOGLE_OAUTH_SETUP.md
+npm-debug.log
+yarn-error.log
